@@ -1,5 +1,5 @@
-# Design Decisions
-Certain design decisions have been made about this project, in order to reach pragmatic milestones faster.
+# What is included here?
+Certain design decisions have been made about this project, in order to reach pragmatic milestones faster. These are analysed in this page.
 
 ## (No) Support for synchronous implementations
 This project does not provide support for synchronous implementations, for two reasons:
